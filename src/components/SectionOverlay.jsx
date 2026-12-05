@@ -1003,7 +1003,7 @@ export default function SectionOverlay({ current, navigate, onLaunchGame }) {
             top: auto; bottom: 0;
             width: 100% !important;
             /* 54dvh leaves the top 46% clean for the planet */
-            height: 54dvh; height: 54vh;
+            height: 54vh; height: 54dvh;
             overflow: hidden;
             z-index: 30;
             /* ── Frosted glass card ──────────────────────────── */
@@ -1122,12 +1122,12 @@ export default function SectionOverlay({ current, navigate, onLaunchGame }) {
 
           /* ── Section-adaptive panel heights ──────────────────── */
           /* Each section gets exactly the room its content needs  */
-          .overlay-panel[data-section="0"] { height: 52dvh; height: 52vh; } /* Home    — hero, short  */
-          .overlay-panel[data-section="1"] { height: 58dvh; height: 58vh; } /* About   — stats grid   */
-          .overlay-panel[data-section="2"] { height: 64dvh; height: 64vh; } /* Skills  — 6 rows       */
-          .overlay-panel[data-section="3"] { height: 58dvh; height: 58vh; } /* Exp     — swipe cards  */
-          .overlay-panel[data-section="4"] { height: 62dvh; height: 62vh; } /* Achvmt  — badges + edu */
-          .overlay-panel[data-section="5"] { height: 56dvh; height: 56vh; } /* Contact — 5 rows       */
+          .overlay-panel[data-section="0"] { height: 60vh; height: 60dvh; } /* Home    — hero, short  */
+          .overlay-panel[data-section="1"] { height: 60vh; height: 60dvh; } /* About   — stats grid   */
+          .overlay-panel[data-section="2"] { height: 66vh; height: 66dvh; } /* Skills  — 6 rows       */
+          .overlay-panel[data-section="3"] { height: 62vh; height: 62dvh; } /* Exp     — swipe cards  */
+          .overlay-panel[data-section="4"] { height: 64vh; height: 64dvh; } /* Achvmt  — badges + edu */
+          .overlay-panel[data-section="5"] { height: 62vh; height: 62dvh; } /* Contact — 5 rows       */
         }
 
         /* ── Landscape mobile (height ≤ 500 px) ─ side glass panel ─ */

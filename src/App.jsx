@@ -84,7 +84,7 @@ export default function App() {
 
       {current === 0 && !showIntro && (
         <div
-          className="fixed bottom-8 left-1/2 -translate-x-1/2 z-30 flex flex-col items-center gap-2 pointer-events-none"
+          className="fixed bottom-8 left-1/2 -translate-x-1/2 z-30 hidden md:flex flex-col items-center gap-2 pointer-events-none"
           style={{ animation: 'fadeInHint 1s ease 2.5s both' }}
         >
           <span className="text-[10px] tracking-widest uppercase" style={{ color: `${SECTION_DATA[0].color}70` }}>

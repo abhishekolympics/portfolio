@@ -419,11 +419,13 @@ function CameraRig({ currentSection, motionEnabled }) {
     const planet = SECTION_DATA[currentSection]
     const stop = CAM_STOPS[currentSection]
     const distance = Math.abs(camera.position.z - stop.z)
-    const travel = motionEnabled
-      ? Math.min(delta * (distance > 35 ? 2.85 : 1.55), 0.13)
-      : Math.min(delta * 1.35, 0.08)
+    const travel = isMobile
+      ? Math.min(delta * (distance > 35 ? 2.85 : 2.6), 0.18)
+      : motionEnabled
+        ? Math.min(delta * (distance > 35 ? 2.85 : 1.55), 0.13)
+        : Math.min(delta * 1.35, 0.08)
 
-    const targetCamX = isMobile ? (planet.x * 0.88 + (planet.side === 'left' ? 3.5 : -3.5)) : stop.x
+    const targetCamX = isMobile ? planet.x : stop.x
     const targetCamY = isMobile ? planet.y * 0.9 + 0.4 : stop.y
     const targetCamZ = isMobile ? planet.z + 16 : stop.z
 
@@ -435,11 +437,11 @@ function CameraRig({ currentSection, motionEnabled }) {
     // the planet on its side of the screen while still making the trip feel steered.
     const sway = motionEnabled && !isMobile ? Math.sin(camera.position.z * 0.025) * 2.2 : 0
     if (isMobile) {
-      target.current.set(planet.x * (planet.side === 'left' ? 0.9 : 0.8), planet.y - 2.4, planet.z - 18)
+      target.current.set(planet.x, planet.y - 10, planet.z - 18)
     } else {
       target.current.set(planet.x * 0.38 + sway, planet.y * 0.34, planet.z - 20)
     }
-    lookAt.current.lerp(target.current, Math.min(delta * (motionEnabled ? 2.05 : 1.2), 0.12))
+    lookAt.current.lerp(target.current, isMobile ? Math.min(delta * 3.2, 0.2) : Math.min(delta * (motionEnabled ? 2.05 : 1.2), 0.12))
     camera.lookAt(lookAt.current)
 
     const velocityX = (camera.position.x - lastX.current) / Math.max(delta, 0.016)

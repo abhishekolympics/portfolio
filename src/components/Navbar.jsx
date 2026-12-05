@@ -20,7 +20,7 @@ export default function Navbar({ currentSection, onNavigate }) {
       initial={{ y: -80, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.6, ease: 'easeOut' }}
-      className="fixed top-0 left-0 right-0 z-50 py-4"
+      className="fixed top-0 left-0 right-0 z-[60] py-4"
       style={{
         background: 'rgba(5,8,22,0.6)',
         backdropFilter: 'blur(16px)',
