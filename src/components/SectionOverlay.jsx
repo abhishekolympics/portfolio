@@ -51,20 +51,21 @@ function HomeContent({ color, navigate }) {
         <div className="mission-eyebrow">Senior Full Stack Engineer</div>
         <div className="mission-headline">
           Building systems <span style={{ color, textShadow: `0 0 20px ${color}80` }}>end-to-end</span>,<br />
-          from APIs to polished UIs.
+          from ledgers and APIs to ops dashboards.
         </div>
       </div>
 
       <div className="mission-type" style={{ color }}>
         <TypeAnimation
-          sequence={['Node.js · TypeScript · React', 2000, 'Payments that never move money twice', 2000, 'Distributed systems on AWS', 2000, 'LLM integrations · RAG', 2000]}
+          sequence={['Node.js · TypeScript · NestJS', 2000, 'Payments that never move money twice', 2000, 'Double-entry ledgers', 2000, 'Distributed systems on AWS', 2000, 'LLM integrations · RAG', 2000]}
           wrapper="span" speed={55} repeat={Infinity}
         />
       </div>
 
       <p className="mission-copy">
-        3+ years building production systems end to end. Led TransFi's Treasury
-        microservice across 12 engineers, and I design for correctness under failure.
+        3+ years building payment systems end to end: a double-entry ledger platform used by
+        10K+ users a day, and TransFi's Treasury microservice, which I proposed and led across
+        12 engineers. I design for correctness under failure.
       </p>
 
       <div className="flex flex-wrap gap-3">
@@ -110,26 +111,27 @@ function HomeContent({ color, navigate }) {
 // ── About ──────────────────────────────────────────────────────────────────────
 
 function AboutContent({ color }) {
-  const stats  = [['3+', 'Years Exp.'], ['12', 'Engineers Led'], ['10K+', 'Msgs / Day'], ['50%', 'Ops Effort ↓']]
+  const stats  = [['3+', 'Years Exp.'], ['12', 'Engineers Led'], ['10K+', 'Users / Day'], ['50%', 'Ops Effort ↓']]
   const traits = [
-    { icon: Code2,  label: 'Clean Code' },
+    { icon: Code2,  label: 'Payments & Ledgers' },
     { icon: Server, label: 'Distributed Systems' },
     { icon: Cloud,  label: 'Cloud Native' },
-    { icon: Cpu,    label: 'AI-augmented' },
+    { icon: Cpu,    label: 'LLM Systems' },
   ]
   return (
     <div className="mission-stack">
       <MissionHeader color={color} code="MISSION LOG" title="About Abhishek" />
       <p className="mission-copy strong">
-        Senior Full Stack Engineer who enjoys owning systems end-to-end. At{' '}
+        Backend-leaning Senior Full Stack Engineer who owns payment systems end to end. Built a US
+        payments and financial operations platform from scratch on a double-entry ledger, now used by
+        10K+ users a day. At{' '}
         <span style={{ color }} className="font-semibold">TransFi</span>, proposed and led the Treasury
-        microservice that moves money between fiat and crypto partners, built so money never moves
-        twice, and shipped React/AG Grid dashboards that cut operational effort by 50%.
+        microservice that moves money between fiat and crypto partners, built so money never moves twice.
       </p>
       <p className="mission-copy">
         I thrive where <span className="text-white font-medium">ownership, reliability, and customer
-        impact</span> matter most: React frontends, Node.js/NestJS backends, AWS, and LLM features
-        on top. Competitive programmer — Google CodeJam Round 2, ICPC Asia.
+        impact</span> matter most: Node.js/NestJS backends, PostgreSQL, AWS and event-driven systems,
+        with React frontends and LLM features on top. Competitive programmer — Google CodeJam Round 2, ICPC Asia.
       </p>
       <div className="mission-stat-grid">
         {stats.map(([v, l]) => (
@@ -153,7 +155,7 @@ function AboutContent({ color }) {
 // ── Skills ─────────────────────────────────────────────────────────────────────
 
 const SKILL_GROUPS = [
-  { cat: 'Languages',     color: '#00ff87', skills: ['TypeScript', 'JavaScript', 'HTML5', 'CSS3'] },
+  { cat: 'Languages',     color: '#00ff87', skills: ['TypeScript', 'JavaScript'] },
   { cat: 'Backend',       color: '#00f0ff', skills: ['Node.js', 'NestJS', 'Express'] },
   { cat: 'Frontend',      color: '#915eff', skills: ['React', 'Next.js', 'Redux Toolkit', 'AG Grid', 'Gatsby'] },
   { cat: 'APIs',          color: '#6bd8ff', skills: ['REST', 'GraphQL', 'Webhooks'] },
@@ -167,7 +169,7 @@ const SKILL_GROUPS = [
 
 const DESIGN_GROUPS = [
   { cat: 'Architecture', color: '#00f0ff', skills: ['Microservices', 'Event-driven', 'Horizontal scaling', 'Load balancing'] },
-  { cat: 'Payments',     color: '#ffd700', skills: ['Idempotency', 'Maker-checker', 'Append-only audit', 'Integer money / locked FX'] },
+  { cat: 'Payments',     color: '#ffd700', skills: ['Double-entry ledger', 'Idempotency', 'Maker-checker', 'Append-only audit', 'Integer money / locked FX'] },
   { cat: 'Messaging',    color: '#915eff', skills: ['SQS queues', 'Dead-letter queues', 'Replay', 'Transactional outbox'] },
   { cat: 'Reliability',  color: '#00ff87', skills: ['Retries + backoff', 'Distributed locks', 'Duplicate events', 'Partial failures'] },
   { cat: 'Data',         color: '#ff6b9d', skills: ['Redis caching', 'Primary/replica', 'Index tuning', 'Sharding'] },
@@ -242,15 +244,15 @@ function SkillsContent({ color, onLaunchGame }) {
 
 const JOBS = [
   {
-    company: 'Freelancing',
+    company: 'US FinTech (Freelance)',
     role: 'Senior Full Stack Engineer',
     period: 'Feb 2026 – Present',
     color: '#00ff87',
     bullets: [
-      'Horizontally scalable API platform built for 3x traffic growth; Redis caching cut response times up to 40%.',
-      'Fault-tolerant SQS pipeline (10K+ messages/day) with DLQ + replay; Redis distributed locks cut concurrency conflicts 90%.',
-      'Read throughput 3x (replicas, index tuning, sharding); React/TypeScript dashboards cut manual effort 30%.',
-      'LLM orchestration layer cut LLM cost 35% and latency 45%; LLM extraction automated 70% of tagging.',
+      'Built a US payments and financial operations platform from scratch on a double-entry ledger, used by 10K+ users/day.',
+      'Duplicate-safe payment processing on SQS (10K–500K messages/day) with DLQ + replay and Redis distributed locks.',
+      'Read throughput 3x with primary/replica Postgres, index tuning and sharding; React/TypeScript ops dashboards.',
+      'LLM orchestration layer (semantic caching, OpenAI/Anthropic fallbacks) cut LLM cost 35%.',
     ],
   },
   {
@@ -259,20 +261,20 @@ const JOBS = [
     period: 'Nov 2024 – Jan 2026',
     color: '#00f0ff',
     bullets: [
-      'Proposed and led the Treasury microservice (NestJS, AWS): 12 engineers across 5 groups, delivered inside the 2-month plan.',
-      'Never moves money twice: three-layer idempotency, maker-checker approvals, append-only audit trail, locked FX.',
-      'Partner adapter interface (SendGrid, Twilio) for ~35% fewer integration defects; verified webhooks on SQS, Lambda, EventBridge.',
-      'React/AG Grid ops dashboards: ~50% less operational effort; LLM ops copilot made root-cause 40% faster.',
+      'Proposed and led the Treasury microservice (NestJS, GraphQL, Docker on AWS): 12 engineers across 5 groups, delivered inside the 2-month plan.',
+      'Never moves money twice at up to $5M/day: three-layer idempotency, maker-checker approvals, append-only audit trail, locked FX.',
+      'Partner adapter interface (payments, SendGrid, Twilio) for ~35% fewer integration defects; verified webhooks on SQS, Lambda, EventBridge.',
+      'Cognito-secured React/AG Grid ops dashboards: ~50% less operational effort; LLM ops copilot made root-cause 40% faster.',
     ],
   },
   {
-    company: 'UK Client',
+    company: 'UK Logistics & Supply Chain Tech (Freelance)',
     role: 'Full Stack Engineer',
     period: 'Jul 2024 – Oct 2024',
     color: '#ff6b9d',
     bullets: [
-      'Reusable React architecture cut duplicated UI work 30%; Redux Toolkit + code splitting cut re-renders 35%.',
-      'React on Node.js/Express + MongoDB with auth flows and protected routes, 20% faster delivery.',
+      'Built an internal operations platform from scratch for teams across the globe: Node.js/Express, MongoDB, Next.js/React.',
+      'Frontend architecture with Redux Toolkit; memoization and code splitting cut re-renders 35%.',
       'Streaming AI chat UI and RAG semantic search on MongoDB Atlas Vector Search (+25% relevance).',
     ],
   },
@@ -282,8 +284,8 @@ const JOBS = [
     period: 'Jun 2023 – Jul 2024',
     color: '#915eff',
     bullets: [
-      'Node.js REST APIs via CI/CD (+20% performance) and MERN + Gatsby apps (+25% content delivery).',
-      'Twilio messaging, SendGrid email and multilingual EJS/i18n templates (+15% engagement).',
+      'Node.js REST and GraphQL APIs, containerized with Docker and deployed to Azure via CI/CD (+20% app and deployment efficiency).',
+      'Twilio messaging, SendGrid email and multilingual EJS/i18n templates (+15% email open and click rates).',
       'LLM localization of email templates, 50% faster turnaround.',
     ],
   },
