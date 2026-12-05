@@ -33,7 +33,7 @@ function HomeContent({ navigate }) {
         className="text-lg font-semibold text-cyan-400 h-7"
       >
         <TypeAnimation
-          sequence={['Full Stack Engineer', 2000, 'Node.js Expert', 2000, 'React Developer', 2000, 'AWS Architect', 2000]}
+          sequence={['Senior Full Stack Engineer', 2000, 'Node.js Expert', 2000, 'React Developer', 2000, 'AWS Architect', 2000]}
           wrapper="span" speed={50} repeat={Infinity}
         />
       </motion.div>

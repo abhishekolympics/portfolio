@@ -121,7 +121,7 @@ function AboutContent({ color }) {
     <div className="mission-stack">
       <MissionHeader color={color} code="MISSION LOG" title="About Abhishek" />
       <p className="mission-copy strong">
-        Full Stack Engineer who enjoys owning systems end-to-end. At{' '}
+        Senior Full Stack Engineer who enjoys owning systems end-to-end. At{' '}
         <span style={{ color }} className="font-semibold">Transfi</span>, designed event-driven
         microservices, built webhook integrations with replay protection, and shipped admin dashboards
         that cut operational effort by 50%.

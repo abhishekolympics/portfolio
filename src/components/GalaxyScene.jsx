@@ -260,7 +260,7 @@ function PlanetLabel({ data, isActive }) {
               textShadow: `0 0 12px #020611, 0 0 18px ${data.color}`,
             }}
           >
-            FULL STACK ENGINEER
+            SENIOR FULL STACK ENGINEER
           </div>
         )}
       </div>

@@ -47,7 +47,7 @@ export default function Hero() {
             >
               <TypeAnimation
                 sequence={[
-                  'Full Stack Engineer',
+                  'Senior Full Stack Engineer',
                   2000,
                   'Node.js Expert',
                   2000,
