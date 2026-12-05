@@ -16,28 +16,29 @@ const SATURN_RING_TEXTURE = '/textures/planets/saturn-ring.png'
 
 export const PROJECTS = [
   {
-    title: 'EventBridge Payments Core',
+    title: 'Treasury Payments Core',
     short: 'PAYMENTS',
-    description: 'Serverless event-driven payment workflows with AWS Lambda, EventBridge, replay-safe webhooks, and operational dashboards.',
-    tags: ['AWS Lambda', 'EventBridge', 'Node.js', 'Webhooks'],
+    description: 'Treasury microservice (NestJS on AWS) moving money between fiat and crypto payment partners. Three-layer idempotency, maker-checker approvals, append-only audit trail, locked FX and verified webhooks, so money never moves twice. Led 12 engineers across 5 groups.',
+    tags: ['NestJS', 'AWS Lambda', 'EventBridge', 'SQS', 'Idempotency'],
     color: '#00f0ff',
     github: 'https://github.com/abhishekolympics',
   },
   {
-    title: 'Admin Mission Console',
-    short: 'ADMIN UI',
-    description: 'React and AgGrid admin surfaces built for fast investigation, clean operations, and lower support effort.',
-    tags: ['React', 'AgGrid', 'TypeScript', 'Dashboards'],
+    title: 'Airline Payment System',
+    short: 'LEDGER',
+    description: 'Payment backend built to be provably correct: 20 simultaneous identical requests produce exactly one side effect, a hash-chained append-only ledger the database refuses to edit, a transactional outbox, and an SQS-style Postgres queue with DLQ. 33 unit + 19 integration tests (Vitest), Newman 18/18.',
+    tags: ['TypeScript', 'PostgreSQL', 'Vitest', 'Outbox', 'Ledger'],
     color: '#915eff',
     github: 'https://github.com/abhishekolympics',
   },
   {
-    title: 'CMS Delivery Engine',
-    short: 'CMS',
-    description: 'Gatsby CMS pipelines and MERN APIs focused on faster content delivery and a smoother multilingual product experience.',
-    tags: ['Gatsby', 'MERN', 'REST', 'i18n'],
+    title: 'Call Around · AI Voice Agent',
+    short: 'AI AGENT',
+    description: 'One request, the AI phones several local businesses in parallel in 4 languages (English, Hindi, Kannada, Tamil) and returns one comparison table. MERN app on Speko voice agents with Gemini place search.',
+    tags: ['React', 'Node.js', 'MongoDB', 'Voice AI', 'LLM'],
     color: '#ff6b9d',
     github: 'https://github.com/abhishekolympics',
+    live: 'https://lnkd.in/p/gYcx5Kne',
   },
 ]
 

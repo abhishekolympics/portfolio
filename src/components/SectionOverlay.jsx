@@ -48,7 +48,7 @@ function HomeContent({ color, navigate }) {
       </div>
 
       <div>
-        <div className="mission-eyebrow">Full Stack Software Engineer</div>
+        <div className="mission-eyebrow">Senior Full Stack Engineer</div>
         <div className="mission-headline">
           Building systems <span style={{ color, textShadow: `0 0 20px ${color}80` }}>end-to-end</span>,<br />
           from APIs to polished UIs.
@@ -57,14 +57,14 @@ function HomeContent({ color, navigate }) {
 
       <div className="mission-type" style={{ color }}>
         <TypeAnimation
-          sequence={['Node.js · TypeScript', 2000, 'React · AWS Lambda', 2000, 'Event-driven systems', 2000, 'AI-augmented dev', 2000]}
+          sequence={['Node.js · TypeScript · React', 2000, 'Payments that never move money twice', 2000, 'Distributed systems on AWS', 2000, 'LLM integrations · RAG', 2000]}
           wrapper="span" speed={55} repeat={Infinity}
         />
       </div>
 
       <p className="mission-copy">
-        3+ years building production-ready web applications. Obsessed with
-        reliability, performance, and real customer impact.
+        3+ years building production systems end to end. Led TransFi's Treasury
+        microservice across 12 engineers, and I design for correctness under failure.
       </p>
 
       <div className="flex flex-wrap gap-3">
@@ -110,10 +110,10 @@ function HomeContent({ color, navigate }) {
 // ── About ──────────────────────────────────────────────────────────────────────
 
 function AboutContent({ color }) {
-  const stats  = [['3+', 'Years Exp.'], ['2', 'Companies'], ['35%', 'Defects ↓'], ['50%', 'Ops Effort ↓']]
+  const stats  = [['3+', 'Years Exp.'], ['12', 'Engineers Led'], ['10K+', 'Msgs / Day'], ['50%', 'Ops Effort ↓']]
   const traits = [
     { icon: Code2,  label: 'Clean Code' },
-    { icon: Server, label: 'Backend' },
+    { icon: Server, label: 'Distributed Systems' },
     { icon: Cloud,  label: 'Cloud Native' },
     { icon: Cpu,    label: 'AI-augmented' },
   ]
@@ -122,13 +122,14 @@ function AboutContent({ color }) {
       <MissionHeader color={color} code="MISSION LOG" title="About Abhishek" />
       <p className="mission-copy strong">
         Senior Full Stack Engineer who enjoys owning systems end-to-end. At{' '}
-        <span style={{ color }} className="font-semibold">Transfi</span>, designed event-driven
-        microservices, built webhook integrations with replay protection, and shipped admin dashboards
-        that cut operational effort by 50%.
+        <span style={{ color }} className="font-semibold">TransFi</span>, proposed and led the Treasury
+        microservice that moves money between fiat and crypto partners, built so money never moves
+        twice, and shipped React/AG Grid dashboards that cut operational effort by 50%.
       </p>
       <p className="mission-copy">
         I thrive where <span className="text-white font-medium">ownership, reliability, and customer
-        impact</span> matter most. Competitive programmer — Google CodeJam Round 2, ICPC Asia.
+        impact</span> matter most: React frontends, Node.js/NestJS backends, AWS, and LLM features
+        on top. Competitive programmer — Google CodeJam Round 2, ICPC Asia.
       </p>
       <div className="mission-stat-grid">
         {stats.map(([v, l]) => (
@@ -152,25 +153,27 @@ function AboutContent({ color }) {
 // ── Skills ─────────────────────────────────────────────────────────────────────
 
 const SKILL_GROUPS = [
-  { cat: 'Languages',     color: '#00ff87', skills: ['TypeScript', 'JavaScript'] },
+  { cat: 'Languages',     color: '#00ff87', skills: ['TypeScript', 'JavaScript', 'HTML5', 'CSS3'] },
   { cat: 'Backend',       color: '#00f0ff', skills: ['Node.js', 'NestJS', 'Express'] },
-  { cat: 'Frontend',      color: '#915eff', skills: ['React', 'AgGrid'] },
+  { cat: 'Frontend',      color: '#915eff', skills: ['React', 'Next.js', 'Redux Toolkit', 'AG Grid', 'Gatsby'] },
   { cat: 'APIs',          color: '#6bd8ff', skills: ['REST', 'GraphQL', 'Webhooks'] },
-  { cat: 'Databases',     color: '#ff6b9d', skills: ['MongoDB', 'PostgreSQL', 'Redis'] },
-  { cat: 'Cloud',         color: '#ffd700', skills: ['AWS', 'Azure'] },
-  { cat: 'AWS',           color: '#ff9a5f', skills: ['Lambda', 'EventBridge', 'SQS', 'S3', 'Cognito'] },
-  { cat: 'Delivery',      color: '#c084fc', skills: ['Docker', 'GitHub Actions', 'CI/CD'] },
-  { cat: 'Observability', color: '#4ade80', skills: ['Datadog', 'AWS CloudWatch'] },
-  { cat: 'AI',            color: '#ff8c00', skills: ['LLM integrations', 'Agentic workflows'] },
+  { cat: 'Databases',     color: '#ff6b9d', skills: ['PostgreSQL', 'MongoDB', 'Redis', 'Read replicas'] },
+  { cat: 'AWS',           color: '#ff9a5f', skills: ['Lambda', 'EventBridge', 'SQS', 'SNS', 'S3', 'Cognito'] },
+  { cat: 'Cloud & Delivery', color: '#c084fc', skills: ['Azure', 'Docker', 'GitHub Actions', 'CI/CD'] },
+  { cat: 'Testing',       color: '#4ade80', skills: ['Vitest', 'Newman', 'Unit', 'Integration'] },
+  { cat: 'Observability', color: '#ffd700', skills: ['Datadog', 'CloudWatch', 'Structured logging'] },
+  { cat: 'AI',            color: '#ff8c00', skills: ['LLM integrations', 'RAG', 'Vector search', 'Agentic workflows'] },
 ]
 
 const DESIGN_GROUPS = [
-  { cat: 'Architecture', color: '#00f0ff', skills: ['Event-driven microservices', 'Webhooks', 'Scheduled / cron jobs'] },
-  { cat: 'Messaging',    color: '#915eff', skills: ['Message queues', 'Dead-letter queues'] },
-  { cat: 'Reliability',  color: '#00ff87', skills: ['Retries', 'Duplicate events', 'Partial failures'] },
-  { cat: 'Caching',      color: '#ff6b9d', skills: ['Cache management'] },
-  { cat: 'Integrations', color: '#ffd700', skills: ['Third-party APIs', 'Email / SMS via SendGrid & Twilio'] },
-  { cat: 'Monitoring',   color: '#ff8c00', skills: ['Alerts', 'Datadog monitors', 'CloudWatch alarms'] },
+  { cat: 'Architecture', color: '#00f0ff', skills: ['Microservices', 'Event-driven', 'Horizontal scaling', 'Load balancing'] },
+  { cat: 'Payments',     color: '#ffd700', skills: ['Idempotency', 'Maker-checker', 'Append-only audit', 'Integer money / locked FX'] },
+  { cat: 'Messaging',    color: '#915eff', skills: ['SQS queues', 'Dead-letter queues', 'Replay', 'Transactional outbox'] },
+  { cat: 'Reliability',  color: '#00ff87', skills: ['Retries + backoff', 'Distributed locks', 'Duplicate events', 'Partial failures'] },
+  { cat: 'Data',         color: '#ff6b9d', skills: ['Redis caching', 'Primary/replica', 'Index tuning', 'Sharding'] },
+  { cat: 'Security',     color: '#6bd8ff', skills: ['JWT', 'OAuth', 'HMAC webhooks', 'AES-256-GCM'] },
+  { cat: 'Integrations', color: '#c084fc', skills: ['Partner adapters', 'SendGrid & Twilio', 'Third-party APIs'] },
+  { cat: 'Monitoring',   color: '#ff8c00', skills: ['Datadog monitors', 'CloudWatch alarms', 'Stalled-transfer alerts'] },
 ]
 
 const SKILL_TABS = [
@@ -239,15 +242,38 @@ function SkillsContent({ color, onLaunchGame }) {
 
 const JOBS = [
   {
-    company: 'Transfi',
+    company: 'Freelancing',
+    role: 'Senior Full Stack Engineer',
+    period: 'Feb 2026 – Present',
+    color: '#00ff87',
+    bullets: [
+      'Horizontally scalable API platform built for 3x traffic growth; Redis caching cut response times up to 40%.',
+      'Fault-tolerant SQS pipeline (10K+ messages/day) with DLQ + replay; Redis distributed locks cut concurrency conflicts 90%.',
+      'Read throughput 3x (replicas, index tuning, sharding); React/TypeScript dashboards cut manual effort 30%.',
+      'LLM orchestration layer cut LLM cost 35% and latency 45%; LLM extraction automated 70% of tagging.',
+    ],
+  },
+  {
+    company: 'TransFi',
     role: 'Senior Software Engineer',
     period: 'Nov 2024 – Jan 2026',
     color: '#00f0ff',
     bullets: [
-      'Event-driven microservices enabling independent scaling & safer deployments.',
-      'Webhook integrations with replay protection; reduced integration defects ~35%.',
-      'Admin dashboards (React + AgGrid) cut operational effort by ~50%.',
-      'Serverless systems: AWS Lambda & EventBridge.',
+      'Proposed and led the Treasury microservice (NestJS, AWS): 12 engineers across 5 groups, delivered inside the 2-month plan.',
+      'Never moves money twice: three-layer idempotency, maker-checker approvals, append-only audit trail, locked FX.',
+      'Partner adapter interface (SendGrid, Twilio) for ~35% fewer integration defects; verified webhooks on SQS, Lambda, EventBridge.',
+      'React/AG Grid ops dashboards: ~50% less operational effort; LLM ops copilot made root-cause 40% faster.',
+    ],
+  },
+  {
+    company: 'UK Client',
+    role: 'Full Stack Engineer',
+    period: 'Jul 2024 – Oct 2024',
+    color: '#ff6b9d',
+    bullets: [
+      'Reusable React architecture cut duplicated UI work 30%; Redux Toolkit + code splitting cut re-renders 35%.',
+      'React on Node.js/Express + MongoDB with auth flows and protected routes, 20% faster delivery.',
+      'Streaming AI chat UI and RAG semantic search on MongoDB Atlas Vector Search (+25% relevance).',
     ],
   },
   {
@@ -256,9 +282,9 @@ const JOBS = [
     period: 'Jun 2023 – Jul 2024',
     color: '#915eff',
     bullets: [
-      'MERN stack apps + Gatsby CMS, improved data delivery by 25%.',
-      'REST APIs via CI/CD cadence → 20% performance improvement.',
-      'Multilingual email templates (EJS + i18n) boosted engagement 15%.',
+      'Node.js REST APIs via CI/CD (+20% performance) and MERN + Gatsby apps (+25% content delivery).',
+      'Twilio messaging, SendGrid email and multilingual EJS/i18n templates (+15% engagement).',
+      'LLM localization of email templates, 50% faster turnaround.',
     ],
   },
 ]
@@ -317,6 +343,7 @@ const ACHVS = [
   { icon: Medal,  title: 'CodeChef Starters',    sub: 'Rank 212 / 11,540',   color: '#00f0ff' },
   { icon: Star,   title: 'ICPC 2023 Asia',        sub: 'Regional Participant', color: '#915eff' },
   { icon: Code2,  title: 'KickStart + HackerCup', sub: 'Global Competitions', color: '#ff6b9d' },
+  { icon: Cpu,    title: 'Internal AI Hackathon', sub: 'Winner · TransFi',    color: '#00ff87' },
 ]
 const EDU = [
   { deg: 'Master of Computer Applications',   inst: 'LPU, Punjab',   period: '2021–2023', color: '#00f0ff' },
